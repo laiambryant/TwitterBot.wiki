@@ -1,4 +1,3 @@
-# Services
 The Services folder is where all the authentication is done and where has its utility functions and its keys. it contains 4 files
 
 * Keys.js
