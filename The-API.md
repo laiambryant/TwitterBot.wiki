@@ -32,7 +32,7 @@ Possible error codes:
 
 ### **GET**    "/bots/names"
 
-FUNCTIONALITY: Return all bot names
+**What Does it do?** Return all bot names
 
 Possible error codes:
 >          200:OK
@@ -42,7 +42,7 @@ Possible error codes:
 
 ### **GET** "/bots/ids"
 
-FUNCTIONALITY:Return all bot ids
+**What Does it do?** Return all bot ids
 
 Possible error codes:
 >          200:OK
@@ -52,7 +52,7 @@ Possible error codes:
 
 ### **GET** "/bots/:id"        
 
-FUNCTIONALITY: return bot corresponding to the id
+**What Does it do?** return bot corresponding to the id
 
 Possible error codes:
 >          200:OK
@@ -62,7 +62,7 @@ Possible error codes:
 
 ### **GET** "/tweets"        
 
-FUNCTIONALITY: Return all tweets
+**What Does it do?** Return all tweets
 
 Possible error codes:
 >          200:OK
@@ -72,7 +72,7 @@ Possible error codes:
 
 ### **GET** "/tweets/:id"        
 
-FUNCTIONALITY: Returns tweet corresponding to the id
+**What Does it do?** Returns tweet corresponding to the id
 
 Possible error codes:
 >          200:OK
@@ -81,7 +81,7 @@ Possible error codes:
 >          500:INTERNAL SERVER ERROR
 
 ### **GET** "/tweets/:user_id"
-FUNCTIONALITY: Returns all tweets from the user corresponding to the id
+**What Does it do?** Returns all tweets from the user corresponding to the id
 Possible error codes:
 >          200:OK
 >          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
@@ -89,14 +89,14 @@ Possible error codes:
 >          500:INTERNAL SERVER ERROR
 
 ### **POST** "/bots"
-FUNCTIONALITY: Creates a new Bot Instance in the DB. The body must contain json.
+**What Does it do?**Creates a new Bot Instance in the DB. The body must contain json.
 Possible error codes:
 >          200:OK
 >          408:REQUEST TIMEOUT, the timeout is 7 seconds
 >          500:INTERNAL SERVER ERROR
 
 ### **PUT** "/bots/:id"
-FUNCTIONALITY: Modifies the bot corresponding to the id 
+**What Does it do?** Modifies the bot corresponding to the id 
 Possible error codes: Modifies the 
 >          200:OK
 >          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
@@ -104,7 +104,7 @@ Possible error codes: Modifies the
 >          500:INTERNAL SERVER ERROR
 
 ### **DELETE** "/bots/:id"
-FUNCTIONALITY:Deletes the bot corresponding to the id
+**What Does it do?** Deletes the bot corresponding to the id
 Possible error codes:
 >          200:OK
 >          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
