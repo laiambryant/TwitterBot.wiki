@@ -6,7 +6,7 @@ The road map in explaining this twitter bot will be structured in the following 
 * [General Information](https://github.com/laiambryant/TwitterBot/wiki/General-Information)
 * [API](https://github.com/laiambryant/TwitterBot/wiki/The-API)
 * [Routes](https://github.com/laiambryant/TwitterBot/wiki/Routes)
-* Services
+* [Services](https://github.com/laiambryant/TwitterBot/wiki/Services)
 * views
 * Things that can be improved on (if time permits)
 
