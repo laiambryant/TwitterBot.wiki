@@ -1,5 +1,3 @@
-# Routes
-
 The routes are very simple and are divided in three separate files, all using express.Router():
 
 * auth_routes.js 
