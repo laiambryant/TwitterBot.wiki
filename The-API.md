@@ -1,0 +1,118 @@
+# Introduction
+The api gives many methods to interact with the Database, retrieve and modify data, for examples go to [my postman API documentation](https://web.postman.co/collections/8114948-b581c4f0-2005-4e6d-ae55-f56821b15a87?workspace=e2341641-1082-4b8b-8450-b78968036cbb)
+
+# Overview:
+The API gives the users 7 GET methods (4 for Bots, 3 for Tweets), 1 POST, 1 PUT and 1 DELETE method (POST,PUT,DELETE only for Bots):
+
+For PUT and POST Requests (Only available for bots) this is the model for the json:
+
+`{`
+    `my_id:String,`
+    `username:String,`
+    `tw_id:Number,`
+    `tw_screen_name:String,`
+    `followers:Number,`
+    `friends:Number,`
+    `active:Boolean`
+`}`
+
+# Methods
+
+The following are the methods offered by the API.
+
+### **GET** "/bots" 
+
+**What Does it do?** Return all bots
+
+Possible error codes:
+>           200:OK
+>           204:NO CONTENT, when there are no bots available in the DB
+>           408:REQUEST TIMEOUT, the timeout is 7 seconds
+>           500:INTERNAL SERVER ERROR
+
+### **GET**    "/bots/names"
+
+FUNCTIONALITY: Return all bot names
+
+Possible error codes:
+>          200:OK
+>          204:NO CONTENT, when there are no bots available in the DB
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **GET** "/bots/ids"
+
+FUNCTIONALITY:Return all bot ids
+
+Possible error codes:
+>          200:OK
+>          204:NO CONTENT, when there are no bots available in the DB
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **GET** "/bots/:id"        
+
+FUNCTIONALITY: return bot corresponding to the id
+
+Possible error codes:
+>          200:OK
+>          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **GET** "/tweets"        
+
+FUNCTIONALITY: Return all tweets
+
+Possible error codes:
+>          200:OK
+>          204:NO CONTENT, when there are no tweets available in the DB
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **GET** "/tweets/:id"        
+
+FUNCTIONALITY: Returns tweet corresponding to the id
+
+Possible error codes:
+>          200:OK
+>          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **GET** "/tweets/:user_id"
+FUNCTIONALITY: Returns all tweets from the user corresponding to the id
+Possible error codes:
+>          200:OK
+>          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **POST** "/bots"
+FUNCTIONALITY: Creates a new Bot Instance in the DB. The body must contain json.
+Possible error codes:
+>          200:OK
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **PUT** "/bots/:id"
+FUNCTIONALITY: Modifies the bot corresponding to the id 
+Possible error codes: Modifies the 
+>          200:OK
+>          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+### **DELETE** "/bots/:id"
+FUNCTIONALITY:Deletes the bot corresponding to the id
+Possible error codes:
+>          200:OK
+>          404:NOT FOUND, The id does not correspond to any of the bots stored in the database
+>          408:REQUEST TIMEOUT, the timeout is 7 seconds
+>          500:INTERNAL SERVER ERROR
+
+# Authentication
+At the time there is no autentication required, but in the future authentication could be certainly added
+
+# Rate limit
+The only limit is how many requests the server can handle... not a very smart idea but time is limited.
