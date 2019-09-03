@@ -4,10 +4,10 @@ The objective of this twitter bot is to have some fun with the Twitter API showi
 The road map in explaining this twitter bot will be structured in the following way:
 
 * [General Information](https://github.com/laiambryant/TwitterBot/wiki/General-Information)
-* The API 
-* The Routes
-* The Services
-* The views
+* [API](https://github.com/laiambryant/TwitterBot/wiki/The-API)
+* Routes
+* Services
+* views
 * Things that can be improved on (if time permits)
 
 I hope you'll enjoy using the bot, it's not perfect but it gets the job done and gives a good understanding of how node, web socket, twitter API and RESTful services work. I worked on this project on my own so i had to use some extra middleware to help me develop it in decent time, but i'll explain how you can expand on it in the specific paragraphs
