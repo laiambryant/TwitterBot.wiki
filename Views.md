@@ -1,5 +1,3 @@
-# Views
-
 The views section is very straight forward. The app uses [ejs](https://ejs.co/) as a view engine.
 The code is all basic html, css and js. Ejs can be very useful for example if you have to render dynamic data like, for example, the name of the user that has authenticated to your app.
 
