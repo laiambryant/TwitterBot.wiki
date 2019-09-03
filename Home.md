@@ -3,7 +3,7 @@ The objective of this twitter bot is to have some fun with the Twitter API showi
 
 The road map in explaining this twitter bot will be structured in the following way:
 
-* General Information
+* [General Information](https://github.com/laiambryant/TwitterBot/wiki/General-Information)
 * The API 
 * The Routes
 * The Services
