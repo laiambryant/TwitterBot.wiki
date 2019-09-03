@@ -1,6 +1,7 @@
 # Routes
 
-The routes are very simple and are divided in three separate files:
+The routes are very simple and are divided in three separate files, all using express.Router():
+
 * auth_routes.js 
 * profile_routes.js
 * routes.js
@@ -31,11 +32,15 @@ router.get('/twitter/callback', passport.authenticate('twitter', {failureRedirec
  
 The second route handles the callback and redirects to /profile/welcome. ATTENTION: Should you want to replicate such function in your project you must give this second function the route you set up in your twitter develepoer account when requesting your user and access tokens.
 
-### profile_routes
+### Profile Routes
 
 The profile routes are simple, all they do is render the page that is requested if user is logged in, if user isn't logged in they redirect to the authentication page. Also the user object is sent with the request, to keep the user logged in.
 
 The only exceptions are the "/msg" and "/tof" routes. The first i'll get into in the views page of the wiki, whilst the the second will be discussed now:
+
+### The Red Thread of Fate
+
+First of all an interesting thing: The name of this page is thread of fate, [here](https://en.wikipedia.org/wiki/Red_thread_of_fate) is a link to read more about it. It is linked to the purpose of the page.
 
 ~~~javascript
 //Thread of fate
@@ -112,4 +117,4 @@ The "/tof" route is the route that starts the tweeting for the user and uses the
 
 ### Routes
 
-Here we handle the basic routes
+The routes file handles basic routes (The main page for example). It also uses express.Router()
