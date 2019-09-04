@@ -7,6 +7,7 @@ The API gives the users 7 GET methods (4 for Bots, 3 for Tweets), 1 POST, 1 PUT 
 For PUT and POST Requests (Only available for bots) this is the model for the json:
 
 ~~~javascript
+{
     my_id:{
         type:String,
     },
@@ -38,6 +39,7 @@ For PUT and POST Requests (Only available for bots) this is the model for the js
     friends:{
         type:Number
     }
+}
 ~~~
 
 # Methods
