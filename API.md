@@ -116,7 +116,7 @@ Possible error codes:
 >          500:INTERNAL SERVER ERROR
 
 ### **POST** "api/bots"
-**What Does it do?**Creates a new Bot Instance in the DB. The body must contain json.
+**What Does it do?** Creates a new Bot Instance in the DB. The body must contain json.
 Possible error codes:
 >          200:OK
 >          408:REQUEST TIMEOUT, the timeout is 7 seconds
