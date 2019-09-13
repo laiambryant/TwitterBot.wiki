@@ -1,1 +1,1 @@
-Placeholder
+In the [Postman](https://www.getpostman.com/) JSON folder there is the JSON file to import the API tests. 
