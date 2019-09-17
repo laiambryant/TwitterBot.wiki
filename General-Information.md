@@ -11,4 +11,4 @@ The Flow of the app is the following:
 
 The authentication is handled with [Passport.js](http://www.passportjs.org/) and with [passport-twitter](http://www.passportjs.org/packages/passport-twitter/), but we'll get into the specifics in the Services Page. Passport uses oAuth 1.0A, so to use the twitter authentication we also had to use [express-sessions](https://www.npmjs.com/package/express-session). Express Sessions creates a Session middleware with some useful options for cookies. To handle requests it uses express.router, to parse cookies it uses [cookie-parser](https://www.npmjs.com/package/cookie-parser), to parse json it uses [body-parser](https://www.npmjs.com/package/body-parser).
 
-It also uses [Socket.io](https://socket.io/) to implement the WebSocket Chat.
+It also uses [Socket.io](https://socket.io/) to implement the WebSocket Chat. 
